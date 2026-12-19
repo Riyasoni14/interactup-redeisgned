@@ -1,0 +1,13 @@
+body{margin:0;background:#11120D}
+@keyframes rIn{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+.in{animation:rIn .8s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+.rv{animation:rIn linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.btn{transition:translate .2s,box-shadow .2s}.btn:hover{translate:0 -2px}
+.ph{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;text-align:center;font-size:13px;overflow:hidden}
+@keyframes bar{from{width:0}}.bar{animation:bar 1.2s .4s cubic-bezier(.2,.7,.2,1) both}
+.lift{transition:translate .25s}.lift:hover{translate:0 -4px}
+@keyframes sw{from{opacity:0;translate:24px 0}to{opacity:1;translate:0 0}}.sw{animation:sw .45s cubic-bezier(.2,.7,.2,1) both}
+input{font:500 16px Inter,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.tint{transition:background .25s,color .25s}.tint:hover{background:#5B7CFF!important;color:#11120D!important}.tint .ar{transition:translate .25s}.tint:hover .ar{translate:4px 0}
+.tint-c{transition:background .25s,color .25s}.tint-c:hover{background:#F1E6DF!important;color:#11120D!important}

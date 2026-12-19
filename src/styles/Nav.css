@@ -1,0 +1,7 @@
+body{margin:0}
+.nv a{transition:color .2s}.nv a:hover{color:#5B7CFF}
+@keyframes nvDrop{from{opacity:0;translate:0 -16px}to{opacity:1;translate:0 0}}
+.nvd{animation:nvDrop .6s ease-out both}
+@keyframes nvGlow{0%{box-shadow:0 0 0 0 rgba(91,124,255,.45)}100%{box-shadow:0 0 0 12px rgba(91,124,255,0)}}
+.nvj{animation:nvGlow 2.6s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

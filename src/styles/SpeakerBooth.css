@@ -1,0 +1,22 @@
+body{margin:0;background:#070806}
+@keyframes rIn{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+.in{animation:rIn .8s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}
+@keyframes mSwing{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+@keyframes mRingPulse{0%{box-shadow:0 0 0 0 rgba(216,207,188,.35)}100%{box-shadow:0 0 0 26px rgba(216,207,188,0)}}
+@keyframes mMicDrop{0%{translate:0 -720px}62%{translate:0 22px}78%{translate:0 -10px}90%{translate:0 4px}100%{translate:0 0}}
+@keyframes mWavesIn{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+[data-motion=mic-hang]{animation:mMicDrop 1.5s .35s cubic-bezier(.45,0,.3,1) both,mSwing 5.5s 1.85s ease-in-out infinite}
+[data-motion=voice-ring]{animation:mRingPulse 2.4s 1.9s ease-out infinite}
+[data-motion=mic-waves]{animation:mWavesIn .7s 1.55s cubic-bezier(.2,.7,.2,1) both}
+.live [data-motion=voice-ring]{animation:none}
+.tint{transition:background .25s,color .25s}.tint:hover{background:#5B7CFF!important;color:#11120D!important}.tint .ar{transition:translate .25s}.tint:hover .ar{translate:4px 0}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(91,124,255,.5)}100%{box-shadow:0 0 0 18px rgba(91,124,255,0)}}.glow{animation:glow 2.4s ease-out infinite}
+@keyframes slotA{0%{opacity:0;translate:0 -40%;filter:blur(6px)}100%{opacity:1;translate:0 0;filter:none}}
+@keyframes slotB{0%{opacity:0;translate:0 -40%;filter:blur(6px)}100%{opacity:1;translate:0 0;filter:none}}
+.sa{animation:slotA .09s linear both}.sb{animation:slotB .09s linear both}.la{animation:slotA .5s cubic-bezier(.2,.7,.2,1) both}.lb{animation:slotB .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;translate:0 60px}to{opacity:1;translate:0 0}}.up{animation:up .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}.fill{transform-origin:0 50%;animation:fill 1s .3s cubic-bezier(.2,.7,.2,1) both}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px circle at var(--sx,50%) var(--sy,40%),rgba(255,240,215,.10),rgba(255,240,215,0) 60%)}
+[data-motion=ring-progress]{transition:stroke-dashoffset 1s linear}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.tint-dk{transition:background .25s,border-color .25s}.tint-dk:hover{background:#3C3D34!important;border-color:#565449!important}

@@ -1,0 +1,14 @@
+body{margin:0;background:#11120D}
+@keyframes rIn{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+.in{animation:rIn .8s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+.rv{animation:rIn linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.btn{transition:translate .2s,box-shadow .2s}.btn:hover{translate:0 -2px}
+.tint{transition:background .25s,color .25s}.tint:hover{background:#5B7CFF!important;color:#11120D!important}.tint .ar{transition:translate .25s}.tint:hover .ar{translate:4px 0}
+.tl{background-image:linear-gradient(currentColor,currentColor);background-size:0% 1.5px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .3s}.tl:hover{background-size:100% 1.5px}
+.ph{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;text-align:center;font-size:13px;overflow:hidden}
+.tile{transition:opacity .4s,scale .4s,filter .4s}
+.tile .cap{opacity:0;translate:0 8px;transition:opacity .3s,translate .3s}.tile:hover .cap{opacity:1;translate:0 0}
+.win{transition:border-color .25s}.win:hover{border-color:rgba(91,124,255,.5)}
+@keyframes stamp{0%{scale:1.8;opacity:0;rotate:-14deg}100%{scale:1;opacity:1;rotate:-6deg}}.stamp{display:inline-block;animation:stamp .5s cubic-bezier(.3,1.4,.5,1) both;animation-timeline:view();animation-range:entry 40% cover 50%}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

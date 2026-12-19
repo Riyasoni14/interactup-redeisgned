@@ -1,0 +1,17 @@
+/*
+  Layer order: page stylesheets (from the design) sit BELOW Tailwind utilities,
+  so the utilities behave exactly like the design's inline styles did
+  (inline styles beat page CSS unless the page CSS uses !important).
+  Tailwind's preflight reset is intentionally NOT included: the design was built
+  on browser default styles, and the reset would change headings, lists and buttons.
+*/
+@layer theme, base, pages, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./";
+
+/* Extra breakpoint: below 1100px the header switches to the hamburger menu
+   (the full nav needs ~1100px to fit on one line). Use as `max-nav:` / `nav:`. */
+@theme {
+  --breakpoint-nav: 68.75rem;
+}
